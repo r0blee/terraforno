@@ -22,6 +22,7 @@ menu:
   - id: jamf-pro
     label: "Jamf Pro"
     description: "Configurations for Jamf Pro using the Jamf Pro and Jamf Platform APIs"
+    tags: [ios, macos, management]
     items:
         
       - id: jamf-setup-manager
@@ -31,6 +32,7 @@ menu:
         auth: auth_jamf_platform_oauth2
         status: deprecated
         warning: "This module is currently being developed and may have unexpected results."
+        tags: [macos, enrollment, setup-manager]
 
       - id: jamf-setup-checklist
         label: "Jamf Setup Checklist"
@@ -38,7 +40,7 @@ menu:
         module: "jamf-pro/jamf-setup-checklist"
         auth: auth_jamf_platform_oauth2
         status: beta
-        tags: [setup, macos]
+        tags: [macos, enrollment, setup-checklist]
 
       - id: platform-sso
         label: "Platform SSO"
@@ -52,6 +54,7 @@ menu:
             auth: auth_jamf_platform_oauth2
             status: coming-soon
             warning: "Expected: Q3 2026"
+            tags: [macos, platform-sso, entra-id ]
 
 
           - id: okta
@@ -61,6 +64,7 @@ menu:
             auth: auth_jamf_platform_oauth2
             status: coming-soon
             warning: "Expected: Q4 2026"
+            tags: [macos, platform-sso, okta]
 
       - id: jamf-setup-reset
         label: "Jamf Setup and Reset"
@@ -69,6 +73,7 @@ menu:
         auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3 2026"
+        tags: [ios, jamf-setup, jamf-reset]
 
       - id: jamf-mobile-assist
         label: "Jamf Mobile Assist"
@@ -77,7 +82,7 @@ menu:
         auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3/Q4 2026"
-        tags: [ios, setup]
+        tags: [ios, jamf-mobile-assist]
 
       - id: internal-test
         label: "Internal Jamf test"
@@ -86,28 +91,19 @@ menu:
         auth: auth_jamf_platform_oauth2
         status: internal
         warning: "This module currently doesn't do anything. It is merely to prove that the secret token is detected"
-        tags: [setup, secret-test]
-
-      - id: worlds-greatest-onboarding
-        label: "The World's Greatest Onboarding"
-        description: "Runs Jamf Setup Manager, Platform SSO (Entra ID), and the Jamf Setup Checklist in order — stops if a step fails"
-        workflow:
-          - jamf-pro/jamf-setup-manager
-          - jamf-pro/platform-sso/entra-id
-          - jamf-pro/jamf-setup-checklist
-        status: deprecated
-        warning: "Expected: Q3 2026"
+        tags: [secret-test]
 
         
   - id: jamf-protect
     label: "Jamf Protect"
     description: "Configurations for Jamf Protect using the Jamf Protect API"
+    tags: [security]
     items:
 
       - id: custom-analytics
         label: "Custom Analytics"
         description: "Deploy custom analytics configurations for Jamf Protect"
-        tags: [security, macos]
+        tags: [macos, security]
         items:
 
           - id: agentic-detections
@@ -121,6 +117,7 @@ menu:
                 module: "jamf-protect/custom-analytics/openclaw_directory_created"
                 auth: auth_jamf_protect_oauth2
                 status: stable
+                tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_gateway_persistence
                 label: "Openclaw Gateway Persistence"
@@ -128,6 +125,7 @@ menu:
                 module: "jamf-protect/custom-analytics/openclaw_gateway_persistence"
                 auth: auth_jamf_protect_oauth2
                 status: stable
+                tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_install
                 label: "OpenClaw Install"
@@ -135,7 +133,7 @@ menu:
                 module: "jamf-protect/custom-analytics/openclaw_install"
                 auth: auth_jamf_protect_oauth2
                 status: stable
-                tags: [MacOS, Install Test]
+                tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_onboard
                 label: "OpenClaw Onboard"
@@ -143,6 +141,7 @@ menu:
                 module: "jamf-protect/custom-analytics/openclaw_onboard"
                 auth: auth_jamf_protect_oauth2
                 status: stable
+                tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_skill_install_clawhub
                 label: "OpenClaw Skill Install ClawHub"
@@ -150,6 +149,7 @@ menu:
                 module: "jamf-protect/custom-analytics/openclaw_skill_install_clawhub"
                 auth: auth_jamf_protect_oauth2
                 status: stable
+                tags: [macos, security, analytics, agentic-detections]
 
       - id: remediation-workflows
         label: "Remediation Workflows"
