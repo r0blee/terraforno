@@ -131,7 +131,7 @@ menu:
               - id: compliance-nist-800-53-rev-5-low
                 label: "Configure NIST 800-53 Rev 5 Low Benchmark"
                 description: "Configure NIST 800-53 Rev 5 Low Compliance Benchmark"
-                module: "jamf-pro/nist-800-53-rev-5-low
+                module: "jamf-pro/nist-800-53-rev-5-low"
                 status: coming-soon
                 warning: "Expected: Q1 2027"
                 tags: [macos, management, security, compliance-benchmarks, nist]
