@@ -41,6 +41,7 @@ menu:
         module: "jamf-pro/jamf-setup-checklist"
         status: beta
         tags: [macos, enrollment, jamf-setup-checklist]
+        symbol: "desktopcomputer.and.macbook"
 
       - id: platform-sso
         label: "Platform SSO"
