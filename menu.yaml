@@ -38,6 +38,7 @@ menu:
         module: "jamf-pro/jamf-setup-checklist"
         auth: auth_jamf_platform_oauth2
         status: beta
+        tags: [setup, macos]
 
       - id: platform-sso
         label: "Platform SSO"
@@ -76,6 +77,7 @@ menu:
         auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3/Q4 2026"
+        tags: [ios, setup]
 
       - id: internal-test
         label: "Internal Jamf test"
@@ -84,6 +86,7 @@ menu:
         auth: auth_jamf_platform_oauth2
         status: internal
         warning: "This module currently doesn't do anything. It is merely to prove that the secret token is detected"
+        tags: [setup, secret-test]
 
       - id: worlds-greatest-onboarding
         label: "The World's Greatest Onboarding"
@@ -104,6 +107,7 @@ menu:
       - id: custom-analytics
         label: "Custom Analytics"
         description: "Deploy custom analytics configurations for Jamf Protect"
+        tags: [security, macos]
         items:
 
           - id: agentic-detections
@@ -131,6 +135,7 @@ menu:
                 module: "jamf-protect/custom-analytics/openclaw_install"
                 auth: auth_jamf_protect_oauth2
                 status: stable
+                tags: [MacOS, Install Test]
 
               - id: openclaw_onboard
                 label: "OpenClaw Onboard"
@@ -205,6 +210,7 @@ menu:
         module: "jamf-platform/set-and-forget-updates"
         auth: auth_jamf_platform_oauth2
         status: beta
+        tags: [Setup, updates]
 
       - id: compliance-cis-lvl1
         label: "Configure CIS Level 1 Benchmark"
