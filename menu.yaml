@@ -22,7 +22,7 @@ menu:
   - id: jamf-pro
     label: "Jamf Pro"
     description: "Configurations for Jamf Pro using the Jamf Pro and Jamf Platform APIs"
-    tags: [ios, macos, management]
+    tags: []
     items:
         
       - id: jamf-setup-manager
@@ -103,7 +103,7 @@ menu:
           - id: compliance-benchmarks-cis
             label: "CIS"
             description: "Configure CIS Compliance Benchmarks"
-            tags: [macos, management, security, compliance-benchmarks, cis]
+            tags: [cis]
             items:
 
               - id: compliance-cis-lvl1
@@ -112,7 +112,7 @@ menu:
                 module: "jamf-pro/cis-lvl1"
                 status: coming-soon
                 warning: "Expected: Q1 2027"
-                tags: [macos, management, security, compliance-benchmarks, cis]
+                tags: [level-1]
 
               - id: compliance-cis-lvl2
                 label: "Configure CIS Level 2 Benchmark"
@@ -120,12 +120,12 @@ menu:
                 module: "jamf-pro/cis-lvl2"
                 status: coming-soon
                 warning: "Expected: Q1 2027"
-                tags: [macos, management, security, compliance-benchmarks, cis]
+                tags: [level-2]
 
           - id: compliance-benchmarks-nist
             label: "NIST"
             description: "Configure NIST Compliance Benchmarks"
-            tags: [macos, management, security, compliance-benchmarks, nist]
+            tags: [nist]
             items:
 
               - id: compliance-nist-800-53-rev-5-low
@@ -134,7 +134,7 @@ menu:
                 module: "jamf-pro/nist-800-53-rev-5-low"
                 status: coming-soon
                 warning: "Expected: Q1 2027"
-                tags: [macos, management, security, compliance-benchmarks, nist]
+                tags: [low]
 
               - id: compliance-nist-800-53-rev-5-moderate
                 label: "Configure NIST 800-53 Rev 5 Moderate Benchmark"
@@ -142,7 +142,7 @@ menu:
                 module: "jamf-pro/nist-800-53-rev-5-moderate"
                 status: coming-soon
                 warning: "Expected: Q1 2027"
-                tags: [macos, management, security, compliance-benchmarks, nist]
+                tags: [moderate]
         
   - id: jamf-protect
     label: "Jamf Protect"
