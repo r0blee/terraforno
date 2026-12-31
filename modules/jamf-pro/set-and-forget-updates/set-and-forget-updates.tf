@@ -3,7 +3,7 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
 
   deployed      = false
   device_groups = [1]
-  name          = "Set and Forget OS updates"
+  name          = "[Terraforno] Set and Forget OS updates"
   software_update = {
 
     deployment_time       = "17:00"
