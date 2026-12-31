@@ -13,6 +13,7 @@
 #      .auth                 auth function to call (from lib/auth.sh)
 #      .status               stable | beta | coming-soon | deprecated | workflow
 #      .warning              optional warning shown, also used for timeline expectations
+#      .symbol               option SF Symbols label for a module. e.g 'shippingbox'
 # ═══════════════════════════════════════════════════════════════
 
 version: "1.0"
@@ -32,6 +33,7 @@ menu:
         status: deprecated
         warning: "This module is currently being developed and may have unexpected results."
         tags: [macos, enrollment, jamf-setup-manager]
+        symbol: "server.rack"
 
       - id: jamf-setup-checklist
         label: "Jamf Setup Checklist"
