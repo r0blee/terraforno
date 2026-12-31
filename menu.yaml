@@ -68,7 +68,7 @@ menu:
         description: "Reset and reconfigure a Jamf environment"
         module: "jamf-pro/jamf-setup-reset"
         status: coming-soon
-        warning: "Expected: Q3 2026"
+        warning: "Expected: Q1 2027"
         tags: [ios, jamf-setup, jamf-reset]
 
       - id: jamf-mobile-assist
@@ -76,7 +76,7 @@ menu:
         description: "Configure Jamf Mobile Assist"
         module: "jamf-pro/jamf-mobile-assist"
         status: coming-soon
-        warning: "Expected: Q3/Q4 2026"
+        warning: "Expected: Q1 2027"
         tags: [ios, jamf-mobile-assist]
 
       - id: internal-test
@@ -99,21 +99,50 @@ menu:
         description: "Configure Compliance Benchmarks from the macOS Security Compliance Project"
         tags: [macos, management, security, compliance-benchmarks]
         items:
-          - id: compliance-cis-lvl1
-            label: "Configure CIS Level 1 Benchmark"
-            description: "Configure CIS Level 1 Compliance Benchmark"
-            module: "jamf-pro/cis-lvl1"
-            status: coming-soon
-            warning: "Expected: Q3 2026"
-            tags: [macos, management, security, compliance-benchmarks, cis]
 
-          - id: compliance-cis-lvl2
-            label: "Configure CIS Level 2 Benchmark"
-            description: "Configure CIS Level 2 Compliance Benchmark"
-            module: "jamf-pro/cis-lvl2"
-            status: coming-soon
-            warning: "Expected: Q3 2026"
+          - id: compliance-benchmarks-cis
+            label: "CIS"
+            description: "Configure CIS Compliance Benchmarks"
             tags: [macos, management, security, compliance-benchmarks, cis]
+            items:
+
+              - id: compliance-cis-lvl1
+                label: "Configure CIS Level 1 Benchmark"
+                description: "Configure CIS Level 1 Compliance Benchmark"
+                module: "jamf-pro/cis-lvl1"
+                status: coming-soon
+                warning: "Expected: Q1 2027"
+                tags: [macos, management, security, compliance-benchmarks, cis]
+
+              - id: compliance-cis-lvl2
+                label: "Configure CIS Level 2 Benchmark"
+                description: "Configure CIS Level 2 Compliance Benchmark"
+                module: "jamf-pro/cis-lvl2"
+                status: coming-soon
+                warning: "Expected: Q1 2027"
+                tags: [macos, management, security, compliance-benchmarks, cis]
+
+          - id: compliance-benchmarks-nist
+            label: "NIST"
+            description: "Configure NIST Compliance Benchmarks"
+            tags: [macos, management, security, compliance-benchmarks, nist]
+            items:
+
+              - id: compliance-nist-800-53-rev-5-low
+                label: "Configure NIST 800-53 Rev 5 Low Benchmark"
+                description: "Configure NIST 800-53 Rev 5 Low Compliance Benchmark"
+                module: "jamf-pro/nist-800-53-rev-5-low
+                status: coming-soon
+                warning: "Expected: Q1 2027"
+                tags: [macos, management, security, compliance-benchmarks, nist]
+
+              - id: compliance-nist-800-53-rev-5-moderate
+                label: "Configure NIST 800-53 Rev 5 Moderate Benchmark"
+                description: "Configure NIST 800-53 Rev 5 Moderate Compliance Benchmark"
+                module: "jamf-pro/nist-800-53-rev-5-moderate"
+                status: coming-soon
+                warning: "Expected: Q1 2027"
+                tags: [macos, management, security, compliance-benchmarks, nist]
         
   - id: jamf-protect
     label: "Jamf Protect"
