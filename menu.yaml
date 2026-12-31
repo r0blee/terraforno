@@ -86,6 +86,19 @@ menu:
         warning: "This module currently doesn't do anything. It is merely to prove that the secret token is detected"
         tags: [secret-test]
 
+      - id: set-and-forget-updates
+        label: "Set and Forget OS Updates"
+        description: "Configure Set and Forget OS updates using DDM in Jamf Blueprints"
+        module: "jamf-platform/set-and-forget-updates"
+        status: beta
+        tags: [Setup, updates]
+
+      - id: compliance-cis-lvl1
+        label: "Configure CIS Level 1 Benchmark"
+        description: "Configure CIS Level 1 Compliance Benchmark"
+        module: "jamf-platform/cis-lvl1"
+        status: coming-soon
+        warning: "Expected: Q3 2026"
         
   - id: jamf-protect
     label: "Jamf Protect"
