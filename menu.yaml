@@ -165,6 +165,7 @@ menu:
             module: "jamf-protect/remediations/remediasoar"
             status: coming-soon
             warning: "Expected: Q4 2026"
+            tags: [macos, security, remediation]
 
           - id: aftermath
             label: "Aftermath"
@@ -172,6 +173,7 @@ menu:
             module: "jamf-protect/remediations/aftermath"
             status: coming-soon
             warning: "Expected: Q4 2026"
+            tags: [macos, security, remediation ]
 
   - id: jamf-connect
     label: "Jamf Connect"
@@ -184,6 +186,7 @@ menu:
         module: "jamf-connect/connect-login"
         status: coming-soon
         warning: "Expected Q4 2026"
+        tags: [macos, jamf-connect]
 
       - id: privilege-elevation
         label: "Configure Privilege Elevation"
@@ -191,6 +194,7 @@ menu:
         module: "jamf-connect/privilege-elevation"
         status: coming-soon
         warning: "Expected: Q3 2026"
+        tags: [macos, jamf-connect, privilege-elevation]
 
       # - id: access-policies
       #   label: "Configure Access Policies"
@@ -199,20 +203,8 @@ menu:
       #   auth: auth_jamf_security_cloud_oauth2
       #   status: coming-soon
         
-  # - id: jamf-platform
-  #   label: "Jamf Platform"
-  #   description: "Configurations for Jamf Platform using the Jamf Platform APIs"
-  #   items:
-  #     - id: set-and-forget-updates
-  #       label: "Set and Forget OS Updates"
-  #       description: "Configure Set and Forget OS updates using DDM in Jamf Blueprints"
-  #       module: "jamf-platform/set-and-forget-updates"
-  #       status: beta
-  #       tags: [Setup, updates]
-
-  #     - id: compliance-cis-lvl1
-  #       label: "Configure CIS Level 1 Benchmark"
-  #       description: "Configure CIS Level 1 Compliance Benchmark"
-  #       module: "jamf-platform/cis-lvl1"
-  #       status: coming-soon
-  #       warning: "Expected: Q3 2026"
+  - id: jamf-platform
+    label: "Jamf Platform"
+    description: "Configurations for Jamf Platform using the Jamf Platform APIs"
+    items:
+     
