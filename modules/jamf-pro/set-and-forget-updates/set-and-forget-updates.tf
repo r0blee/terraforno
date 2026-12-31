@@ -1,6 +1,5 @@
 resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
-  provider = jamfplatform
-
+  
   deployed      = false
   device_groups = [1]
   name          = "[Terraforno] Set and Forget OS updates"
