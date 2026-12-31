@@ -116,6 +116,7 @@ menu:
                 status: coming-soon
                 warning: "Expected: Q1 2027"
                 tags: [level-1]
+                symbol: "checkmark.shield"
 
               - id: compliance-cis-lvl2
                 label: "Configure CIS Level 2 Benchmark"
@@ -124,6 +125,7 @@ menu:
                 status: coming-soon
                 warning: "Expected: Q1 2027"
                 tags: [level-2]
+                symbol: "checkmark.shield"
 
           - id: compliance-benchmarks-nist
             label: "NIST"
@@ -138,6 +140,7 @@ menu:
                 status: coming-soon
                 warning: "Expected: Q1 2027"
                 tags: [low]
+                symbol: "checkmark.shield"
 
               - id: compliance-nist-800-53-rev-5-moderate
                 label: "Configure NIST 800-53 Rev 5 Moderate Benchmark"
@@ -146,6 +149,7 @@ menu:
                 status: coming-soon
                 warning: "Expected: Q1 2027"
                 tags: [moderate]
+                symbol: "checkmark.shield"
         
   - id: jamf-protect
     label: "Jamf Protect"
@@ -232,6 +236,7 @@ menu:
         status: coming-soon
         warning: "Expected Q4 2026"
         tags: [macos, jamf-connect]
+        symbol: "person.badge.key"
 
       - id: privilege-elevation
         label: "Configure Privilege Elevation"
@@ -240,6 +245,7 @@ menu:
         status: coming-soon
         warning: "Expected: Q3 2026"
         tags: [macos, jamf-connect, privilege-elevation]
+        symbol: "person.badge.key"
 
       # - id: access-policies
       #   label: "Configure Access Policies"
