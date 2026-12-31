@@ -23,8 +23,13 @@
 #   }
 # }
 
-resource "jamfplatform_pro_package" "jamf_setup_manager_1_4_7_652" {
-  display_name        = "TERRAFORNO TEST - Jamf Setup Manager v1.4.7-652"
-  file_name           = "Setup.Manager-1.4.7-652.pkg"
-  package_file_source = "https://github.com/jamf/Setup-Manager/releases/download/v1.4.7/Setup.Manager-1.4.7-652.pkg"
+# resource "jamfplatform_pro_package" "jamf_setup_manager_1_4_7_652" {
+#   display_name        = "TERRAFORNO TEST - Jamf Setup Manager v1.4.7-652"
+#   file_name           = "Setup.Manager-1.4.7-652.pkg"
+#   package_file_source = "https://github.com/jamf/Setup-Manager/releases/download/v1.4.7/Setup.Manager-1.4.7-652.pkg"
+# }
+
+resource "jamfplatform_pro_category" "jamf_setup_manager" {
+  name     = "TERRAFORNO TEST - Jamf Setup Manager"
+  priority = 9
 }
