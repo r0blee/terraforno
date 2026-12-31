@@ -29,7 +29,6 @@ menu:
         label: "Jamf Setup Manager"
         description: "Configure the Jamf Setup Manager enrollment experience"
         module: "jamf-pro/jamf-setup-manager"
-        auth: auth_jamf_platform_oauth2
         status: deprecated
         warning: "This module is currently being developed and may have unexpected results."
         tags: [macos, enrollment, setup-manager]
@@ -38,7 +37,6 @@ menu:
         label: "Jamf Setup Checklist"
         description: "Deploy a Jamf Setup Checklist configuration"
         module: "jamf-pro/jamf-setup-checklist"
-        auth: auth_jamf_platform_oauth2
         status: beta
         tags: [macos, enrollment, setup-checklist]
 
@@ -51,7 +49,6 @@ menu:
             label: "Entra ID"
             description: "An example Platform SSO configuration with Microsoft Entra ID that you can adjust with your own organisational settings."
             module: "jamf-pro/platform-sso/entra-id"
-            auth: auth_jamf_platform_oauth2
             status: coming-soon
             warning: "Expected: Q3 2026"
             tags: [macos, platform-sso, entra-id ]
@@ -61,7 +58,6 @@ menu:
             label: "Okta"
             description: "An example Platform SSO configuration with Microsoft Entra ID that you can adjust with your own organisational settings."
             module: "jamf-pro/platform-sso/okta"
-            auth: auth_jamf_platform_oauth2
             status: coming-soon
             warning: "Expected: Q4 2026"
             tags: [macos, platform-sso, okta]
@@ -70,7 +66,6 @@ menu:
         label: "Jamf Setup and Reset"
         description: "Reset and reconfigure a Jamf environment"
         module: "jamf-pro/jamf-setup-reset"
-        auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3 2026"
         tags: [ios, jamf-setup, jamf-reset]
@@ -79,7 +74,6 @@ menu:
         label: "Jamf Mobile Assist"
         description: "Configure Jamf Mobile Assist"
         module: "jamf-pro/jamf-mobile-assist"
-        auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3/Q4 2026"
         tags: [ios, jamf-mobile-assist]
@@ -88,7 +82,6 @@ menu:
         label: "Internal Jamf test"
         description: "Configure a super secret internal test"
         module: "jamf-pro/internal-test"
-        auth: auth_jamf_platform_oauth2
         status: internal
         warning: "This module currently doesn't do anything. It is merely to prove that the secret token is detected"
         tags: [secret-test]
@@ -115,7 +108,6 @@ menu:
                 label: "OpenClaw Directory Created"
                 description: "This creates a custom analytic that detects if the directory for OpenClaw is created."
                 module: "jamf-protect/custom-analytics/openclaw_directory_created"
-                auth: auth_jamf_protect_oauth2
                 status: stable
                 tags: [macos, security, analytics, agentic-detections]
 
@@ -123,7 +115,6 @@ menu:
                 label: "Openclaw Gateway Persistence"
                 description: "This creates a custom analytic for detection of OpenClaw's gateway persistence (~/Library/LaunchAgents/ai.openclaw.gateway.plist)."
                 module: "jamf-protect/custom-analytics/openclaw_gateway_persistence"
-                auth: auth_jamf_protect_oauth2
                 status: stable
                 tags: [macos, security, analytics, agentic-detections]
 
@@ -131,7 +122,6 @@ menu:
                 label: "OpenClaw Install"
                 description: "This creates a custom analytic for detection of OpenClaw installation commands from openclaw.ai."
                 module: "jamf-protect/custom-analytics/openclaw_install"
-                auth: auth_jamf_protect_oauth2
                 status: stable
                 tags: [macos, security, analytics, agentic-detections]
 
@@ -139,7 +129,6 @@ menu:
                 label: "OpenClaw Onboard"
                 description: "This creates a custom analytic for detection of OpenClaw onboard command to initiate setup."
                 module: "jamf-protect/custom-analytics/openclaw_onboard"
-                auth: auth_jamf_protect_oauth2
                 status: stable
                 tags: [macos, security, analytics, agentic-detections]
 
@@ -147,7 +136,6 @@ menu:
                 label: "OpenClaw Skill Install ClawHub"
                 description: "This creates a custom analytic for detection of skills installed from Clawhub via npx command."
                 module: "jamf-protect/custom-analytics/openclaw_skill_install_clawhub"
-                auth: auth_jamf_protect_oauth2
                 status: stable
                 tags: [macos, security, analytics, agentic-detections]
 
@@ -160,7 +148,6 @@ menu:
             label: "RemediaSOAR"
             description: "Configure a RemediaSOAR example Workflows"
             module: "jamf-protect/remediations/remediasoar"
-            auth: auth_jamf_platform_oauth2
             status: coming-soon
             warning: "Expected: Q4 2026"
 
@@ -168,7 +155,6 @@ menu:
             label: "Aftermath"
             description: "Configure a remediation using Aftermath SOAR Playbook"
             module: "jamf-protect/remediations/aftermath"
-            auth: auth_jamf_platform_oauth2
             status: coming-soon
             warning: "Expected: Q4 2026"
 
@@ -181,7 +167,6 @@ menu:
         label: "Configure Jamf Connect Login"
         description: "Configure Jamf Connect login window settings and identity provider"
         module: "jamf-connect/connect-login"
-        auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected Q4 2026"
 
@@ -189,7 +174,6 @@ menu:
         label: "Configure Privilege Elevation"
         description: "Configure Jamf Connect privilege elevation policies"
         module: "jamf-connect/privilege-elevation"
-        auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3 2026"
 
@@ -208,7 +192,6 @@ menu:
         label: "Set and Forget OS Updates"
         description: "Configure Set and Forget OS updates using DDM in Jamf Blueprints"
         module: "jamf-platform/set-and-forget-updates"
-        auth: auth_jamf_platform_oauth2
         status: beta
         tags: [Setup, updates]
 
@@ -216,6 +199,5 @@ menu:
         label: "Configure CIS Level 1 Benchmark"
         description: "Configure CIS Level 1 Compliance Benchmark"
         module: "jamf-platform/cis-lvl1"
-        auth: auth_jamf_platform_oauth2
         status: coming-soon
         warning: "Expected: Q3 2026"
