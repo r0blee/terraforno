@@ -90,17 +90,30 @@ menu:
       - id: set-and-forget-updates
         label: "Set and Forget OS Updates"
         description: "Configure Set and Forget OS updates using DDM in Jamf Blueprints"
-        module: "jamf-platform/set-and-forget-updates"
+        module: "jamf-pro/set-and-forget-updates"
         status: beta
         tags: [macos, ios, patching, software-updates]
+      
+      - id: compliance-benchmarks
+        label: "Compliance Benchmarks"
+        description: "Configure Compliance Benchmarks from the macOS Security Compliance Project"
+        tags: [macos, management, security, compliance-benchmarks]
+        items:
+          - id: compliance-cis-lvl1
+            label: "Configure CIS Level 1 Benchmark"
+            description: "Configure CIS Level 1 Compliance Benchmark"
+            module: "jamf-pro/cis-lvl1"
+            status: coming-soon
+            warning: "Expected: Q3 2026"
+            tags: [macos, management, security, compliance-benchmarks, cis]
 
-      - id: compliance-cis-lvl1
-        label: "Configure CIS Level 1 Benchmark"
-        description: "Configure CIS Level 1 Compliance Benchmark"
-        module: "jamf-platform/cis-lvl1"
-        status: coming-soon
-        warning: "Expected: Q3 2026"
-        tags: [macos, compliance-benchmarks]
+          - id: compliance-cis-lvl2
+            label: "Configure CIS Level 2 Benchmark"
+            description: "Configure CIS Level 2 Compliance Benchmark"
+            module: "jamf-pro/cis-lvl2"
+            status: coming-soon
+            warning: "Expected: Q3 2026"
+            tags: [macos, management, security, compliance-benchmarks, cis]
         
   - id: jamf-protect
     label: "Jamf Protect"
