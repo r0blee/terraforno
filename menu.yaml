@@ -165,35 +165,35 @@ menu:
                 label: "OpenClaw Directory Created"
                 description: "This creates a custom analytic that detects if the directory for OpenClaw is created."
                 module: "jamf-protect/custom-analytics/openclaw_directory_created"
-                status: stable
+                status: coming-soon
                 tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_gateway_persistence
                 label: "Openclaw Gateway Persistence"
                 description: "This creates a custom analytic for detection of OpenClaw's gateway persistence (~/Library/LaunchAgents/ai.openclaw.gateway.plist)."
                 module: "jamf-protect/custom-analytics/openclaw_gateway_persistence"
-                status: stable
+                status: coming-soon
                 tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_install
                 label: "OpenClaw Install"
                 description: "This creates a custom analytic for detection of OpenClaw installation commands from openclaw.ai."
                 module: "jamf-protect/custom-analytics/openclaw_install"
-                status: stable
+                status: coming-soon
                 tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_onboard
                 label: "OpenClaw Onboard"
                 description: "This creates a custom analytic for detection of OpenClaw onboard command to initiate setup."
                 module: "jamf-protect/custom-analytics/openclaw_onboard"
-                status: stable
+                status: coming-soon
                 tags: [macos, security, analytics, agentic-detections]
 
               - id: openclaw_skill_install_clawhub
                 label: "OpenClaw Skill Install ClawHub"
                 description: "This creates a custom analytic for detection of skills installed from Clawhub via npx command."
                 module: "jamf-protect/custom-analytics/openclaw_skill_install_clawhub"
-                status: stable
+                status: coming-soon
                 tags: [macos, security, analytics, agentic-detections]
 
       - id: remediation-workflows
