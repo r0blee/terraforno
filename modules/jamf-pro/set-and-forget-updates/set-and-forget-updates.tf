@@ -40,10 +40,8 @@ data "jamfplatform_device_groups" "all_managed_iphones" {
   ]
 }
 
-
-
 resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
-  name = "Set and Forget OS Updates"
+  name = "[Terraforno] Set and Forget OS Updates"
   component_blocks = [
     {
       software_update = {
@@ -60,8 +58,4 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
     data.jamfplatform_device_groups.all_managed_iphones.device_groups[*].id,
     data.jamfplatform_device_groups.all_managed_ipads.device_groups[*].id,
   )
-}
-
-output "debug_all_managed_clients" {
-  value = data.jamfplatform_device_groups.all_managed_clients
 }
