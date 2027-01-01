@@ -46,11 +46,12 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
 
   component_blocks = [
     {
+       name = "Set and Forget OS updates"
       software_update = {
-      deployment_time       = "17:00"
-      details_url_value     = "https://support.apple.com/en-us/100100"
-      enforce_after_days    = 7
-      ignore_major_versions = false
+        deployment_time       = "17:00"
+        details_url_value     = "https://support.apple.com/en-us/100100"
+        enforce_after_days    = 7
+        ignore_major_versions = false
       }
     }
   ]
@@ -60,6 +61,4 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
     jamfplatform_device_group.all_managed_iphones.id,
     jamfplatform_device_group.all_managed_ipads.id,
   ]
-  name = "Set and Forget OS updates"
-}
 }
