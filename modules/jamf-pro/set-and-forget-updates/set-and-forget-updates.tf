@@ -61,3 +61,7 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
     data.jamfplatform_device_groups.all_managed_ipads[0].id
   ]
 }
+
+output "debug_all_managed_clients" {
+  value = data.jamfplatform_device_groups.all_managed_clients
+}
