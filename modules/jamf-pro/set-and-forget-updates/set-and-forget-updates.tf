@@ -59,6 +59,6 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
   device_groups = [
     jamfplatform_device_groups.all_managed_clients_computer.id,
     jamfplatform_device_groups.all_managed_iphones.id,
-    jamfplatform_device_groups.all_managed_ipads.id,
+    jamfplatform_device_groups.all_managed_ipads.id
   ]
 }
