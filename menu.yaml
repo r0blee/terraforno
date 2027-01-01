@@ -94,8 +94,9 @@ menu:
         label: "Set and Forget OS Updates"
         description: "Configure Set and Forget OS updates using DDM in Jamf Blueprints"
         module: "jamf-pro/set-and-forget-updates"
-        status: beta
+        status: stable
         tags: [macos, ios, patching, software-updates]
+        symbol: "square.and.arrow.down"
       
       - id: compliance-benchmarks
         label: "Compliance Benchmarks"
