@@ -82,14 +82,6 @@ menu:
         warning: "Expected: Q1 2027"
         tags: [ios, jamf-mobile-assist]
 
-      - id: internal-test
-        label: "Internal Jamf test"
-        description: "Configure a super secret internal test"
-        module: "jamf-pro/internal-test"
-        status: internal
-        warning: "This module currently doesn't do anything. It is merely to prove that the secret token is detected"
-        tags: [secret-test]
-
       - id: set-and-forget-updates
         label: "Set and Forget OS Updates"
         description: "Configure Set and Forget OS updates using DDM in Jamf Blueprints"
