@@ -52,7 +52,7 @@ resource "jamfplatform_blueprints_blueprint" "set_and_forget_os_updates" {
       enforce_after_days    = 7
       ignore_major_versions = false
       }
-    
+    }
   ]
   deployed = false
   device_groups = [
